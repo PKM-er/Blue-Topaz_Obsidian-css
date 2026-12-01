@@ -149,7 +149,7 @@ settings:
     default-light: '#00000000'
     default-dark: '#00000000'
   -
-    id: background-settings
+    id: background-settings-images
     title: 1.2 Background images
     title.zh: 1.2 背景设置
     type: heading
@@ -358,8 +358,6 @@ settings:
     description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
     type: variable-text
     default: url("https://")
-  -
-
 
   -
     id: background-notebook-liked-switch
@@ -535,7 +533,7 @@ settings:
     max: 1
     step: 0.05
   -
-    id: background-settings-markdown-page
+    id: background-settings-file-explorer
     title: 1.2.4 File explorer background
     title.zh: 1.2.4 文件栏背景
     type: heading
@@ -761,14 +759,14 @@ settings:
     type: variable-text
     default: 15px
   -
-    id: background-settings
+    id: detail-settings
     title: 2. Detail settings
     title.zh: 2. 细节设置
     type: heading
     level: 1
     collapsed: false
   -
-    id: color-settings
+    id: detail-color-settings
     title: 2.1 Color settings
     title.zh: 2.1 颜色设置
     type: heading
@@ -1132,7 +1130,7 @@ settings:
     level: 2
     collapsed: true
   -
-    id: font-settings
+    id: font-family-settings
     title: 2.2.1 Font family
     title.zh: 2.2.1 字体设置
     type: heading
@@ -1988,7 +1986,7 @@ settings:
     type: class-toggle
     default: false
   -
-    id: other-typography-settings
+    id: split-pane-typography-settings
     title: 2.2.5 *.md file in split pane
     title.zh: 2.2.5 侧面拆分面板中的md文件
     type: heading
@@ -2396,7 +2394,7 @@ settings:
     max: 6
     step: 0.1
   -
-    id: list-style-change-options-folder
+    id: list-style-change-options-unordered
     title: 2.3.2.1 Unordered list
     title.zh: 2.3.2.1 无序列表
     type: heading
@@ -2537,7 +2535,7 @@ settings:
     default-light: '#00000000'
     default-dark: '#00000000'
   -
-    id: list-style-change-options-folder
+    id: list-style-change-options-ordered
     title: 2.3.2.2 Ordered list
     title.zh: 2.3.2.2 有序列表
     type: heading
@@ -3446,7 +3444,7 @@ settings:
     type: class-toggle
     default: false
   -
-    id: icons-style-folder
+    id: images-style-folder
     title: 2.3.13 Images
     title.zh: 2.3.13 图片
     type: heading
@@ -3790,7 +3788,7 @@ settings:
     type: variable-text
     default: 1px
   -
-    id: tag-color-settings
+    id: setting-menu-option-panes-settings
     title: 2.3.16 Setting, Menu, Option panes
     title.zh: 2.3.16 设置、菜单、选项面板
     type: heading
@@ -4305,7 +4303,7 @@ settings:
     type: variable-text
     default: normal
   -
-    id: highlight-bg-color-folder
+    id: popover-settings
     title: 2.3.26 Popover 
     title.zh: 2.3.26 悬浮预览弹窗
     type: heading
@@ -4512,7 +4510,7 @@ settings:
     default: true
     description : 目前内置class：🔸circle_btn 圆形按钮🔸blank 透明按钮🔸grad_button渐变按钮🟣g_purple 紫色🔵g_blue蓝色🟢g_green 绿色💚g_lightgreen 浅绿🟡g_yellow黄色
   -
-    id: style-options-for-buttons-plugin-heading
+    id: style-options-for-dataview-heading
     title: 3.6 Dataview
     type: heading
     level: 2
