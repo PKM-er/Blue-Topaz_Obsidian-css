@@ -30792,13 +30792,11 @@ body:not(.theme-light.background-settings-workplace-background-image) .workspace
 
 /*=== Bases 列表视图 ===*/
 
+/* Obsidian sets an inline height on these containers (virtualised list
+   rows); forcing height: auto !important made embedded list views stop
+   at the first rows (#742). Leave the height to core. */
 .bases-list-container {
-	height: auto !important;
 	overflow: visible;
-}
-
-.bases-list-group {
-  height: auto !important;
 }
 
 .bases-list-group > .bases-group-heading {
