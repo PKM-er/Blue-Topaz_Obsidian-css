@@ -8584,6 +8584,20 @@ body.color-scheme-options-chocolate-topaz #calendar-container {
   line-height: 0.6;
 }
 
+body.color-scheme-options-autumn-topaz:where(.theme-light:not(
+  .is-mobile, .layout-style-options-rectangle, .background-settings-workplace-background-image
+)) {
+  --status-bar-bg: var(--background-secondary);
+  --bt-vault-profile-background: var(--background-secondary);
+
+  /* Match sidebar tabs and the macOS toggle to the main tab strip. */
+  & .workspace-tabs.mod-top,
+  & .sidebar-toggle-button.mod-secondary {
+    --sidebar-tab-container-background: var(--background-secondary-alt);
+    --tab-container-background: var(--background-secondary-alt);
+  }
+}
+
 body.color-scheme-options-autumn-topaz .theme-light,
 body.color-scheme-options-autumn-topaz.theme-light {
   /*色系设置*/
@@ -30594,7 +30608,7 @@ body.enable-alternative-checkboxes li[data-task=U] > p > input:checked {
 
 body:not(.theme-light.background-settings-workplace-background-image) .workspace-split.mod-left-split .workspace-sidedock-vault-profile 
 {
-   background-color: var(--ribbon-background);
+   background-color: var(--bt-vault-profile-background, var(--ribbon-background));
 }
 /**** Bases start ****/
 
