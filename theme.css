@@ -8584,20 +8584,6 @@ body.color-scheme-options-chocolate-topaz #calendar-container {
   line-height: 0.6;
 }
 
-body.color-scheme-options-autumn-topaz:where(.theme-light:not(
-  .is-mobile, .layout-style-options-rectangle, .background-settings-workplace-background-image
-)) {
-  --status-bar-bg: var(--background-secondary);
-  --bt-vault-profile-background: var(--background-secondary);
-
-  /* Match sidebar tabs and the macOS toggle to the main tab strip. */
-  & .workspace-tabs.mod-top,
-  & .sidebar-toggle-button.mod-secondary {
-    --sidebar-tab-container-background: var(--background-secondary-alt);
-    --tab-container-background: var(--background-secondary-alt);
-  }
-}
-
 body.color-scheme-options-autumn-topaz .theme-light,
 body.color-scheme-options-autumn-topaz.theme-light {
   /*色系设置*/
@@ -22756,6 +22742,32 @@ body:not(.color-scheme-options-simplicity-topaz) .workspace-tabs {
 
 .workspace-tab-header-container {
   background: var(--background-secondary-alt);
+}
+
+/* Obsidian gives top sidebar tabs and the macOS toggle their own backgrounds. */
+body:where(:not(
+  .is-mobile,
+  .is-translucent:not(.is-fullscreen),
+  .layout-style-options-rectangle,
+  .bt-bubble-layout,
+  .background-settings-workplace-background-image,
+  .color-scheme-options-simplicity-topaz
+)) {
+  & .mod-sidedock .workspace-tabs.mod-top,
+  & .sidebar-toggle-button.mod-secondary {
+    --sidebar-tab-container-background: var(--background-secondary-alt);
+  }
+
+  /* When the secondary sidebar is closed, the toggle belongs to the main tabs. */
+  & .sidebar-toggle-button.mod-secondary {
+    --tab-container-background: var(--background-secondary-alt);
+  }
+
+  /* Keep the mint accent at the top in Autumn light mode. */
+  &.color-scheme-options-autumn-topaz:where(.theme-light) {
+    --status-bar-bg: var(--background-secondary);
+    --bt-vault-profile-background: var(--background-secondary);
+  }
 }
 
 body.background-settings-workplace-background-image .workspace-tab-header-container,
