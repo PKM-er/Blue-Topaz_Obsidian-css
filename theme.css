@@ -22744,6 +22744,36 @@ body:not(.color-scheme-options-simplicity-topaz) .workspace-tabs {
   background: var(--background-secondary-alt);
 }
 
+/* Obsidian gives top sidebar tabs and the macOS toggle their own backgrounds. */
+body:where(:not(
+  .is-mobile,
+  .is-translucent:not(.is-fullscreen),
+  .layout-style-options-rectangle,
+  .bt-bubble-layout,
+  .background-settings-workplace-background-image,
+  .color-scheme-options-simplicity-topaz
+)) {
+  & .workspace-ribbon.mod-primary::before {
+    background-color: var(--background-secondary-alt);
+  }
+
+  & .mod-sidedock .workspace-tabs.mod-top,
+  & .sidebar-toggle-button.mod-secondary {
+    --sidebar-tab-container-background: var(--background-secondary-alt);
+  }
+
+  /* When the secondary sidebar is closed, the toggle belongs to the main tabs. */
+  & .sidebar-toggle-button.mod-secondary {
+    --tab-container-background: var(--background-secondary-alt);
+  }
+
+  /* Keep the mint accent at the top in Autumn light mode. */
+  &.color-scheme-options-autumn-topaz:where(.theme-light) {
+    --status-bar-bg: var(--background-secondary);
+    --bt-vault-profile-background: var(--background-secondary);
+  }
+}
+
 body.background-settings-workplace-background-image .workspace-tab-header-container,
 body.background-settings-workplace-background-image:not(.is-frameless) .workspace-split.mod-root .workspace-tab-header-container,
 body.background-settings-workplace-background-image:not(.is-frameless) .mod-root .workspace-tabs .workspace-leaf,
@@ -30594,7 +30624,7 @@ body.enable-alternative-checkboxes li[data-task=U] > p > input:checked {
 
 body:not(.theme-light.background-settings-workplace-background-image) .workspace-split.mod-left-split .workspace-sidedock-vault-profile 
 {
-   background-color: var(--ribbon-background);
+   background-color: var(--bt-vault-profile-background, var(--ribbon-background));
 }
 /**** Bases start ****/
 
