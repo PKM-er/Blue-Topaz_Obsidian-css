@@ -22753,6 +22753,10 @@ body:where(:not(
   .background-settings-workplace-background-image,
   .color-scheme-options-simplicity-topaz
 )) {
+  & .workspace-ribbon.mod-primary::before {
+    background-color: var(--background-secondary-alt);
+  }
+
   & .mod-sidedock .workspace-tabs.mod-top,
   & .sidebar-toggle-button.mod-secondary {
     --sidebar-tab-container-background: var(--background-secondary-alt);
