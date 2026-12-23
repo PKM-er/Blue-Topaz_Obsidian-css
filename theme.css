@@ -1529,7 +1529,7 @@ settings:
     default: false
   -
     id: h3-underline-width
-    title: Header 6 underline width
+    title: Header 3 underline width
     title.zh: 下划线宽度
     type: variable-text
     default: 1px
